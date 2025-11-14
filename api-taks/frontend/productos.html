@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Productos</h1>
+
+    <!-- 💗 Formulario para agregar o editar productos -->
+    <section id="formulario">
+      <input
+        type="text"
+        id="nombreProd"
+        placeholder="Nombre del producto"
+        required
+      />
+      <input
+        type="number"
+        id="precioProd"
+        placeholder="Precio"
+        required
+      />
+      <input
+        type="number"
+        id="stockProd"
+        placeholder="Cantidad disponible"
+        required
+      />
+      <select id="categoriaProd" required>
+        <option value="" disabled selected>Selecciona una categoría</option>
+      </select>
+
+      <button id="btnGuardarProd">Guardar Producto</button>
+    </section>
+
+    <!-- 🖤 Lista de productos -->
+    <section class="lista">
+      <h3>Lista de Productos</h3>
+      <div id="listaProductos"></div>
+    </section>
+
+    <br />
+    <br />
+    <a href="index.html" class="btn-volver">
+    <button>⟵ Volver a Inicio</button>
+    </a>
+    <br>
+    <footer>
+      <p>© 2025 Tu Tienda — Panel de gestión de productos</p>
+    </footer>
+  </main>
+
+  <script src="script_productos.js"></script>
+</body>
+</html>

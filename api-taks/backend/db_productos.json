@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "hh",
+        "precio": 2333.0,
+        "stock": 39,
+        "categoria_id": 1
+    },
+    {
+        "id": 2,
+        "nombre": "pantalon",
+        "precio": 200000.0,
+        "stock": 84,
+        "categoria_id": 2
+    },
+    {
+        "id": 3,
+        "nombre": "camisa",
+        "precio": 20000.0,
+        "stock": 2,
+        "categoria_id": 2
+    }
+]

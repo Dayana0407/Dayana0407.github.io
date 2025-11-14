@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "producto_id": 1,
+        "cantidad": 9,
+        "total": 20997.0
+    },
+    {
+        "id": 2,
+        "producto_id": 1,
+        "cantidad": 9,
+        "total": 20997.0
+    },
+    {
+        "id": 3,
+        "producto_id": 2,
+        "cantidad": 2,
+        "total": 400000.0
+    }
+]

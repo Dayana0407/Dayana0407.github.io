@@ -1,0 +1,279 @@
+/* 💖 SHEIN STYLE - Delicado, Organizado y con más aire */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --main-color: #111;
+  --accent-color: #ffb6c1; /* rosado SHEIN */
+  --accent-soft: #ffe4eb;  /* fondo rosado claro */
+  --hover-color: #ff9db2;
+  --bg-color: #fff;
+  --text-color: #333;
+  --border-color: #f2dbe1;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- BODY ---------- */
+body {
+  background: linear-gradient(to bottom right, #ffffff, #fff5f8);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 40px;
+  color: var(--text-color);
+}
+
+/* ---------- CONTENEDOR ---------- */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: var(--bg-color);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 60px 50px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+/* ---------- TÍTULOS ---------- */
+h1 {
+  font-size: 2.3rem;
+  color: var(--main-color);
+  margin-bottom: 14px;
+  letter-spacing: 1.2px;
+}
+
+h2 {
+  color: #555;
+  font-weight: 400;
+  font-size: 1.15rem;
+  margin-bottom: 45px;
+  letter-spacing: 0.3px;
+}
+
+/* ---------- BOTÓN VOLVER ---------- */
+.btn-back {
+  display: inline-block;
+  margin-bottom: 35px;
+  text-decoration: none;
+}
+
+.btn-back button {
+  background-color: #fff;
+  border: 1px solid var(--border-color);
+  color: var(--main-color);
+  border-radius: 30px;
+  padding: 9px 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+.btn-back button:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+/* ---------- FORMULARIO ---------- */
+#formulario {
+  margin-bottom: 35px;
+}
+
+input, select, textarea {
+  width: 280px;
+  padding: 12px 16px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 12px;
+  background-color: #fff;
+  font-size: 1rem;
+  letter-spacing: 0.4px;
+  transition: 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.3);
+  outline: none;
+}
+
+/* ---------- BOTONES ---------- */
+button {
+  padding: 13px 28px;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--accent-color);
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 5px 15px rgba(255, 182, 193, 0.4);
+  letter-spacing: 2.6px;
+}
+
+button:hover {
+  background-color: var(--hover-color);
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ---------- TARJETAS CRUD ---------- */
+.tarea {
+  background: var(--accent-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 22px 28px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column; /* 👈 Esto hace que los elementos se apilen en columna */
+  align-items: flex-start; /* 👈 Alinea el contenido a la izquierda */
+  box-shadow: var(--shadow);
+  transition: 0.3s ease;
+  letter-spacing: 0.4px;
+  margin-bottom: 10px;
+}
+
+.tarea:hover {
+  transform: translateY(-4px);
+  background-color: #fff8fa;
+}
+
+.tarea strong {
+  font-size: 1.1rem;
+  color: var(--main-color);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.tarea small {
+  color: #777;
+  font-size: 0.9rem;
+  display: block;
+  line-height: 1.4;
+}
+
+/* ---------- BOTONES EN TARJETA ---------- */
+.acciones {
+  margin-top: 12px; /* 👈 Un pequeño espacio entre el texto y los botones */
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start; /* 👈 Alinea los botones a la izquierda */
+}
+
+
+.acciones button {
+  background-color: #fff;
+  color: var(--main-color);
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  padding: 5px 16px;
+  font-size: 0.9rem;
+  transition: 0.2s ease;
+  letter-spacing: 0.4px;
+}
+
+.acciones button:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+.acciones button.eliminar {
+  background-color: #ffdce0;
+  color: #a0002d;
+  border: none;
+}
+
+.acciones button.eliminar:hover {
+  background-color: #ffb3b3;
+  color: #fff;
+}
+
+/* ---------- CATÁLOGO VISUAL ---------- */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 56px;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background-color: #fff8fa;
+}
+
+.card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.card h4 {
+  color: var(--main-color);
+  font-weight: 500;
+  margin: 8px 0;
+  letter-spacing: 0.5px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ---------- PIE ---------- */
+footer {
+  margin-top: 45px;
+  font-size: 0.9rem;
+  color: #888;
+  letter-spacing: 0.3px;
+}
+
+/* ---------- ANIMACIÓN ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .container {
+    padding: 35px 25px;
+  }
+  #formulario {
+    flex-direction: column;
+  }
+  input, select, textarea {
+    width: 100%;
+  }
+  .tarea {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .acciones {
+    margin-top: 12px;
+    justify-content: flex-end;
+    width: 100%;
+  }
+}

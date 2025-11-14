@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Ventas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Registrar Venta</h1>
+
+    <!-- 💗 Formulario para registrar una venta -->
+    <section id="formulario">
+      <select id="productoVenta" required>
+        <option value="" disabled selected>Selecciona un producto</option>
+      </select>
+
+      <input
+        type="number"
+        id="cantidadVenta"
+        placeholder="Cantidad"
+        min="1"
+        required
+      />
+
+      <button id="btnRegistrarVenta">Registrar Venta</button>
+    </section>
+
+    <!-- 🖤 Historial de ventas -->
+    <section class="lista">
+      <h3>Historial de Ventas</h3>
+      <div id="listaVentas"></div>
+    </section>
+
+    <br />
+    <a href="index.html" class="btn-volver">
+    <button>⟵ Volver a Inicio</button>
+    </a>
+    <br>
+    <footer>
+      <p>© 2025 Tu Tienda — Panel de gestión de ventas</p>
+    </footer>
+
+  </main>
+
+  <script src="script_ventas.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filtrar Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Filtrar Productos</h1>
+
+    <!-- 💗 Filtro de categorías -->
+    <section id="formulario">
+      <select id="filtroCategoria" required>
+        <option value="" disabled selected>Selecciona una categoría</option>
+      </select>
+      <button id="btnFiltrar">Filtrar</button>
+    </section>
+
+    <!-- 🖤 Resultados del filtro -->
+    <section class="lista">
+      <h3>Resultados del Filtro</h3>
+      <div id="resultadoFiltro"></div>
+    </section>
+
+    <br />
+    <br />
+    <a href="index.html" class="btn-volver">
+    <button>⟵ Volver a Inicio</button>
+    </a>
+    <br>
+    <footer>
+      <p>© 2025 Tu Tienda — Panel de filtrado de productos</p>
+    </footer>
+  </main>
+
+  <script src="script_filtros.js"></script>
+</body>
+</html>
